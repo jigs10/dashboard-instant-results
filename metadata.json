@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard Instant Results",
+  "description": "A React application that simulates a dashboard with instant job processing feedback, similar to ChatGPT's UI. It demonstrates dynamic routing and state management to create a seamless user experience.",
+  "requestFramePermissions": []
+}
